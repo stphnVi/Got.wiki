@@ -1,2 +1,2 @@
-:bookmark: **Planificación del proyecto**
+:bomb:  **Planificación del proyecto**
 * [Home](https://github.com/stphn1117/Got/wiki)

@@ -1,7 +1,6 @@
-# Got
-## un controlador de versiones inspirado en SVN
+# Got Wiki!
 
-**Got es un programa que funciona a traves de la consola para el manejo de código, es un manejador de versiones que registra los cambios en archivos de computadores permitiendo la colaboración entre personas.**
+**Got es un programa que funciona a traves de la consola de comandos para el manejo de código, es un manejador de versiones que registra los cambios en archivos de computadores permitiendo la colaboración entre personas. Este funciona mediante un esquema centralizado como SVN**
 
 Instituto Tecnológico de Costa Rica
 

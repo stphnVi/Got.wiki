@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/stphn1117/Got/master/GotDiagram.png)

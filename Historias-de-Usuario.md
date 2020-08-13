@@ -9,7 +9,7 @@
 
 * Yo como usuario/a quiero que la aplicación maneje los archivos mediante las estructuras de datos necesarias.
 
-* Yo como usuario/a quiero que al crear un repositorio Got genere un archivo (.gotignore) para poder especificar cuales deben ser ignorados por el control de versiones.
+* Yo como usuario/a quiero que, al crear un repositorio, Got genere un archivo (.gotignore) para poder especificar cuales deben ser ignorados por el control de versiones.
 
 * Yo como usuario/a quiero poder acceder a la información de cada comando en Got.
 

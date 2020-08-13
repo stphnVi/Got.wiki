@@ -23,4 +23,4 @@
 
 * Yo como usuario/a quiero poder ver las variaciones en los archivos, si han sido cambiados, agregados o eliminados, en comparación al commit previo.
 
-12. Yo como usuario/a quiero ver el historial de cambios de un archivo especifico.
+* Yo como usuario/a quiero ver el historial de cambios de un archivo especifico.

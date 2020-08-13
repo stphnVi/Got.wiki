@@ -7,4 +7,4 @@
 
 :bookmark:  **Estructuras**
 * [Algorítmos](https://github.com/stphn1117/Got/wiki/Algor%C3%ADtmos)
-* [Estructuras de Datos](https://github.com/stphn1117/Got/wiki/Patrones-de-diseño)
+* [Patrones de diseño](https://github.com/stphn1117/Got/wiki/Patrones-de-diseño)

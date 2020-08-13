@@ -4,3 +4,7 @@ En el presente proyecto se utilizaron los arreglos para almacenar conjuntos de o
 
 ## Árbol Binario
 Los árboles binarios son estructuras de datos no lineales con forma jerárquica. Estos estan compuestos de nodos, estructuras que contienen un valor determinado. Además, se caracterizan por tener un nodo raíz y porque cada nodo apunta a un máximo de dos nodos. A partir de cada nodo se puede acceder a la estructura del enlace izquierdo, el derecho y el previo, que sería el nodo padre. 
+
+## Base de Datos
+Hace referencia a una colección de datos que se guardan en el disco, los cuales estan relacionados entre sí y tienen un proposito en específico. Estos son manejados por un sistema de administración de bases de datos, de forma que es más fácil realizar operaciones CRUD y otras.
+Se implementó el uso de una base de datos para almacenar los archivos de los usuarios y así mismo, acceder a eventos previos para realizar nuevas operaciones. 
